@@ -11,7 +11,7 @@ css: publications
 
 ## Peer-reviewed
 
-* [Horizontal Decorrelation Scales of Turbulent Dissipation in the Ocean Thermocline][pr25]  
+* [Horizontal decorrelation scales of turbulent dissipation in the ocean thermocline][pr25]  
 __K. G. Hughes__, J. N. Moum, T. M. S. Johnston, and D. L. Rudnick (2026)  
 *J. Phys. Oceanogr.*, 56, 2955–2964, doi:10.1175/JPO-D-26-0024.1
 
