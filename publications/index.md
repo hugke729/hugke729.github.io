@@ -11,6 +11,10 @@ css: publications
 
 ## Peer-reviewed
 
+* [Horizontal Decorrelation Scales of Turbulent Dissipation in the Ocean Thermocline][pr25]  
+__K. G. Hughes__, J. N. Moum, T. M. S. Johnston, and D. L. Rudnick (2026)  
+*J. Phys. Oceanogr.*, 56, 2955–2964, doi:10.1175/JPO-D-26-0024.1
+
 * [The seasonality of Greenland iceberg melt and its influences on fjord properties and dynamics][pr24]  
 K. Kinne, R. M. Sanchez, L. Siegelman, F. Straneo, and __K. G. Hughes__ (2025)  
 *J. Geophys. Res. Oceans*, 130, e2025JC022587, doi: 10.1029/2025JC022587
