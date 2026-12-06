@@ -109,7 +109,7 @@ G. H. Leonard, S. M. Mager, A. G. Pauling, __K. G. Hughes__, and I. J. Smith (20
 
 * [Estimates of the refreezing rate in an ice-shelf borehole][pr3]  
 __K. G. Hughes__, P. J. Langhorne, and M. J. M. Williams (2013)  
-<grey>*J. Glaciol.*, 59, 938–948, doi:10.3189/2013JoG12J117</grey>
+*J. Glaciol.*, 59, 938–948, doi:10.3189/2013JoG12J117
 
 ## Conference proceedings
 
