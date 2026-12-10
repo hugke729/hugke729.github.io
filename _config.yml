@@ -16,6 +16,8 @@ urls:
       url: https://brushingupscience.com
     - text: Data
       url: /data/
+    - text: U. Waikato page
+      url: https://profiles.waikato.ac.nz/ken.hughes
 
 url: "https://hugke729.github.io"
 baseurl: ""
