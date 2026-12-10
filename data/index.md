@@ -9,7 +9,8 @@ css: publications
 
 This page includes links to datasets associated with some papers I have published. For some papers, a secondary link may be provided for redundancy, but the dataset at the link is identical. Please let me know if any links appear broken.
 
-__Horizontal decorrelation scales of turbulent dissipation in the ocean thermocline (submitted)__  
+__Horizontal decorrelation scales of turbulent dissipation in the ocean thermocline (2026)__  
+*J. Phys. Oceanogr.*, doi:10.1175/JPO-D-26-0024.1  
 [Data link][decorrelation_link]  
 
 __Imaging thermocline microstructure in 2D with swaths traced by wave-pumped χpods (2025)__  
